@@ -1,0 +1,36 @@
+Código,Nome da Opção,Tipo,Ação / Valor (Payload),Ordem,Perfil,Ambiente
+1,Meus Agendamentos,comando,MEUS_AGENDAMENTOS,1,todos,todos
+2,Minha USAFA,submenu,,2,todos,todos
+2.01,USAFA Aloha,encaminhar,ENCAMINHAR,1,todos,todos
+2.02,USAFA Anhanguera,encaminhar,ENCAMINHAR,2,todos,todos
+2.03,USAFA Antártica,encaminhar,ENCAMINHAR,3,todos,todos
+2.04,USAFA Aviação,encaminhar,ENCAMINHAR,4,todos,todos
+2.05,USAFA Boqueirão,encaminhar,ENCAMINHAR,5,todos,todos
+2.06,USAFA Caiçara,encaminhar,ENCAMINHAR,6,todos,todos
+2.07,USAFA Esmeralda,encaminhar,ENCAMINHAR,7,todos,todos
+2.08,USAFA Forte,encaminhar,ENCAMINHAR,8,todos,todos
+2.09,USAFA Guaramar,encaminhar,ENCAMINHAR,9,todos,todos
+2.10,USAFA Guilhermina,encaminhar,ENCAMINHAR,10,todos,todos
+2.11,USAFA Maracanã,encaminhar,ENCAMINHAR,11,todos,todos
+2.12,USAFA Melvi,encaminhar,ENCAMINHAR,12,todos,todos
+2.13,USAFA Melvi II,encaminhar,ENCAMINHAR,13,todos,todos
+2.14,USAFA Mirim I,encaminhar,ENCAMINHAR,14,todos,todos
+2.15,USAFA Mirim II,encaminhar,ENCAMINHAR,15,todos,todos
+2.16,USAFA Noêmia,encaminhar,ENCAMINHAR,16,todos,todos
+2.17,USAFA Ocian,encaminhar,ENCAMINHAR,17,todos,todos
+2.18,USAFA Princesa,encaminhar,ENCAMINHAR,18,todos,todos
+2.19,USAFA Quietude,encaminhar,ENCAMINHAR,19,todos,todos
+2.20,USAFA Real,encaminhar,ENCAMINHAR,20,todos,todos
+2.21,USAFA Ribeirópolis,encaminhar,ENCAMINHAR,21,todos,todos
+2.22,USAFA Rio Branco,encaminhar,ENCAMINHAR,22,todos,todos
+2.23,USAFA Samambaia,encaminhar,ENCAMINHAR,23,todos,todos
+2.24,USAFA Santa Marina,encaminhar,ENCAMINHAR,24,todos,todos
+2.25,USAFA São Jorge,encaminhar,ENCAMINHAR,25,todos,todos
+2.26,USAFA Solemar,encaminhar,ENCAMINHAR,26,todos,todos
+2.27,USAFA Tude Bastos,encaminhar,ENCAMINHAR,27,todos,todos
+2.28,USAFA Tupi,encaminhar,ENCAMINHAR,28,todos,todos
+2.29,USAFA Tupiry,encaminhar,ENCAMINHAR,29,todos,todos
+2.30,USAFA Vila Alice,encaminhar,ENCAMINHAR,30,todos,todos
+2.31,USAFA Vila Sônia,encaminhar,ENCAMINHAR,31,todos,todos
+3,Regulação,encaminhar,ENCAMINHAR,3,todos,todos
+4,Transporte - TFD,encaminhar,ENCAMINHAR,4,todos,todos
